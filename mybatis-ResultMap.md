@@ -4,4 +4,4 @@ When mybatis use the select clause, you can set the result type as `resultType` 
 
 `resultMap`	A named reference to an external resultMap. Result maps are the most powerful feature of MyBatis, and with a good understanding of them, many difficult mapping cases can be solved. 
 
-for a select clause return one row data, the result data was composed as a map, key is the table's column name, and value is the column value, if no row selected, it will return `null`; while if the `select` return more than one rows, it will return a list of `returnType` data, if no row selected, it will return an empty list(It depends on mybatis implementation). 
+For a select clause return one row data, the result data was composed as a map, key is the table's column name, and value is the column value, if no row selected, it will return `null`; while if the `select` return more than one rows, it will return **a list of `returnType` data**, if no row selected, it will return an empty list(It depends on mybatis implementation). 
