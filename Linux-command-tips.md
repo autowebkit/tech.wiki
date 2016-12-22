@@ -24,7 +24,7 @@
 ## check system run time, user and load
 `uptime`
 `top`
-## check network
+## check network hardware info
 `lspci | grep -i "eth"`
 `ethtool eth0`
 
