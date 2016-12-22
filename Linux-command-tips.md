@@ -24,11 +24,14 @@
 ## check system run time, user and load
 `uptime`
 `top`
+## check network
+`lspci | grep -i "eth"`
+`ethtool eth0`
 
-# mount | column -t # 查看挂接的分区状态
-# fdisk -l # 查看所有分区
-# swapon -s # 查看所有交换分区
-# hdparm -i /dev/hda # 查看磁盘参数(仅适用于IDE设备)
+## mount | column -t # 查看挂接的分区状态
+## fdisk -l # 查看所有分区
+## swapon -s # 查看所有交换分区
+## hdparm -i /dev/hda # 查看磁盘参数(仅适用于IDE设备)
 # dmesg | grep IDE # 查看启动时IDE设备检测状况 网络
 # ifconfig # 查看所有网络接口的属性
 # iptables -L # 查看防火墙设置
